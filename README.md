@@ -8,10 +8,10 @@ Permite realizar operaciones básicas sobre archivos de texto y además incluye 
 1. Leer archivo → Muestra en consola el contenido de un archivo existente.  
 2. Escribir archivo nuevo → Crea un archivo con el contenido que introduzca el usuario.  
 3. Sobrescribir archivo → Sustituye completamente el contenido de un archivo existente.  
-4. Modificar (apéndice) → Añade texto al final de un archivo existente sin borrar lo previo.  
+4. Modificar un archivo (apéndice) → Añade texto al final de un archivo existente sin borrar lo previo.  
+5. Codificar archivo → Convierte el contenido de un archivo a Base64.  
+6. Decodificar archivo → Recupera el contenido original de un archivo codificado en Base64.
 5. Borrar archivo → Elimina un archivo tras confirmación del usuario.  
-6. Codificar archivo → Convierte el contenido de un archivo a Base64.  
-7. Decodificar archivo → Recupera el contenido original de un archivo codificado en Base64.  
 
 ## Ejecución
 
@@ -62,14 +62,13 @@ It provides basic operations for text files and also includes functions for Base
 
 ## Features
 
-1. **Read file** → Displays the content of an existing file in the console.  
-2. **Write new file** → Creates a file with the content entered by the user.  
-3. **Overwrite file** → Completely replaces the content of an existing file.  
-4. **Append (modify)** → Adds text at the end of an existing file without deleting its current content.  
-5. **Delete file** → Deletes a file after user confirmation.  
-6. **Encode file** → Converts the content of a file into Base64 format.  
-7. **Decode file** → Restores the original content from a Base64 encoded file.  
-
+1. **Leer archivo** → Displays the content of an existing file in the console.  
+2. **Escribir archivo nuevo (Write new file)** → Creates a file with the content entered by the user.  
+3. **Sobrescribir archivo(Overwrite file)** → Completely replaces the content of an existing file.  
+4. **Modificar un archivo (Append) (modify)** → Adds text at the end of an existing file without deleting its current content.  
+5. **Codificar archivo (Encode file)** → Converts the content of a file into Base64 format.  
+6. **Decodificar archivo (Decode file)** → Restores the original content from a Base64 encoded file.  
+7. **Borrar archivo (Delete file)** → Deletes a file after user confirmation.  
 ## Usage
 
 1. Clone this repository:  
